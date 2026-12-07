@@ -153,7 +153,7 @@ test('whatsapp message carries the order and opens the configured number', () =>
   assert.match(text, /\*Order placed\* NP-261208-1900/);
   assert.match(text, /Flat: A-1204/);
   assert.match(text, /Qty: 500 g/);
-  assert.match(text, /Please collect the paneer from Prestige Notting Hill, Tower 1, Flat No 1088/);
+  assert.match(text, /Please collect the paneer from Prestige Elysian, Tower 1, Flat No 1088/);
   assert.match(text, /Pay to this UPI/);
   assert.match(text, /Payment is not mandatory Now, it can be done post delivery as well/);
   const url = new URL(whatsappShareUrl(text, config.whatsappNumber));

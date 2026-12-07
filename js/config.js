@@ -11,7 +11,7 @@
 
 export const CONFIG = {
   societyName: 'Prestige Notting Hill',
-  collectionNote: 'Please collect the paneer from Prestige Notting Hill, Tower 1, Flat No 1088',
+  collectionNote: 'Please collect the paneer from Prestige Elysian, Tower 1, Flat No 1088',
   prices: {
     'Malai Paneer': {
       100: 90,
