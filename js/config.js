@@ -34,7 +34,7 @@ export const CONFIG = {
   },
   upiId: 'tarunaoberoi@okhdfcbank',
   payeeName: 'Prestige Notting Hill Paneer',
-  appsScriptUrl: 'https://script.google.com/macros/s/AKfycbzYyZ3_Rgrf_PyK1wVPRTFw9Z1YkSuDYmPpnbLnj9RqoLUo9PAfwc8SMJ6MatQLC5SZrQ/exec',
+  appsScriptUrl: 'https://script.google.com/macros/s/AKfycbwWUa_-j7_XZsJ9paDVqsKE7A7gqIHC5XHqob3i5leBe84CNk0-Q8A7a9IdagRVCAGMWA/exec',
   whatsappNumber: '9988845200',
   whatsappGroupName: 'PannerOrdersRecord',
   whatsappGroupUrl: 'https://chat.whatsapp.com/JPKZZSMDGr0DNulQhNcja5',
