@@ -30,6 +30,18 @@ Opening that URL in a browser should show `{"ok":true,"service":"nottinghill-pan
 
 Each order is one row on the **Orders** tab: time in IST, order id, delivery date and time, name, mobile, flat, paneer, grams, amount, UPI ID, and whether the resident marked it as paid. If an older script is already deployed, deploy a new version so the sheet no longer expects a rate per kilogram.
 
+After the row is saved, the script emails the order. The address starts as `gs7876.bksc@gmail.com`, set in `NOTIFY.to` at the top of `Code.gs`. Deploy a new version and allow the script to send email. The resident still sees the order as placed if the email cannot be sent.
+
+Opening the web app URL, or saving an order, adds a **Settings** tab on that same spreadsheet. Edit a cell there to change the mail without another deploy:
+
+- `notifyEmail` — one address, or several separated by commas
+- `notifyEnabled` — `Yes` or `No`
+- `notifySubject` — the start of the subject line
+- `fromName` — the name shown on the email
+- `societyName` and `collectionNote` — lines included in the email
+
+A filled Settings cell is used instead of the matching value in `NOTIFY`.
+
 ## 3. Publish on GitHub Pages
 
 The files in this repository are the site. No build step is required.

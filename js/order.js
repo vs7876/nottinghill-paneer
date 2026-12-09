@@ -297,7 +297,11 @@ export async function submitToSheet(url, payload) {
 
   let response;
   try {
-    response = await fetch(endpoint, {
+    const target = new URL(endpoint);
+    // Some mobile browsers drop the POST body while following Google's redirect.
+    // The order is also on the URL so the sheet can still read it.
+    target.searchParams.set('order', JSON.stringify(payload));
+    response = await fetch(target, {
       method: 'POST',
       redirect: 'follow',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },

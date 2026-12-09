@@ -1,4 +1,4 @@
-import { CONFIG } from './config.js';
+import { CONFIG } from './config.js?v=20261209-order';
 import {
   buildOrder,
   duplicateMessage,
@@ -20,7 +20,7 @@ import {
   submitToSheet,
   whatsappShareUrl,
   whatsappText,
-} from './order.js';
+} from './order.js?v=20261209-order';
 
 const MEMORY_KEY = 'nottinghill-paneer-contact';
 const THEME_KEY = 'nottinghill-paneer-theme';

@@ -8,6 +8,10 @@
 // whatsappNumber     Mobile number that receives each order on WhatsApp.
 // whatsappGroupName  Kept for reference. Orders are sent to whatsappNumber.
 // whatsappGroupUrl   Optional invite link: https://chat.whatsapp.com/...
+//
+// Order email is sent by the Google Sheet script, not by this page.
+// Change the address in NOTIFY.to at the top of google-apps-script/Code.gs,
+// or on the Settings tab key notifyEmail. Current address: gs7876.bksc@gmail.com
 
 export const CONFIG = {
   societyName: 'Prestige Notting Hill',
@@ -34,7 +38,7 @@ export const CONFIG = {
   },
   upiId: 'tarunaoberoi@okhdfcbank',
   payeeName: 'Prestige Notting Hill Paneer',
-  appsScriptUrl: 'https://script.google.com/macros/s/AKfycbwWUa_-j7_XZsJ9paDVqsKE7A7gqIHC5XHqob3i5leBe84CNk0-Q8A7a9IdagRVCAGMWA/exec',
+  appsScriptUrl: 'https://script.google.com/macros/s/AKfycbyy6mz2zgNXpcMW60z3A6UxeeN083FM_jzdCpK8Au8vrW1_CUBRlQbOeUmNnEzx3B096Q/exec',
   whatsappNumber: '9988845200',
   whatsappGroupName: 'PannerOrdersRecord',
   whatsappGroupUrl: 'https://chat.whatsapp.com/JPKZZSMDGr0DNulQhNcja5',
